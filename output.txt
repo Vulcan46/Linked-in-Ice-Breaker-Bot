@@ -1,0 +1,508 @@
+a-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_cloud_services-0.6.41-py3-none-any.whl.metadata (3.5 kB)
+Collecting llama-parse>=0.5.0 (from llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_parse-0.6.40-py3-none-any.whl.metadata (6.9 kB)
+Collecting llama-cloud-services>=0.6.40 (from llama-parse>=0.5.0->llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_cloud_services-0.6.40-py3-none-any.whl.metadata (3.5 kB)
+Collecting llama-parse>=0.5.0 (from llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_parse-0.6.39-py3-none-any.whl.metadata (6.9 kB)
+Collecting llama-cloud-services>=0.6.39 (from llama-parse>=0.5.0->llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_cloud_services-0.6.39-py3-none-any.whl.metadata (3.5 kB)
+Collecting llama-parse>=0.5.0 (from llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_parse-0.6.38-py3-none-any.whl.metadata (6.9 kB)
+Collecting llama-cloud-services>=0.6.37 (from llama-parse>=0.5.0->llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_cloud_services-0.6.38-py3-none-any.whl.metadata (3.5 kB)
+Collecting llama-cloud>=0.0.11 (from llama-index-indices-managed-llama-cloud>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_cloud-0.1.29-py3-none-any.whl.metadata (1.2 kB)
+Collecting llama-cloud-services>=0.6.37 (from llama-parse>=0.5.0->llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_cloud_services-0.6.37-py3-none-any.whl.metadata (3.5 kB)
+Collecting llama-parse>=0.5.0 (from llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_parse-0.6.37-py3-none-any.whl.metadata (6.9 kB)
+  Downloading llama_parse-0.6.36-py3-none-any.whl.metadata (6.9 kB)
+Collecting llama-cloud-services>=0.6.36 (from llama-parse>=0.5.0->llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_cloud_services-0.6.36-py3-none-any.whl.metadata (3.5 kB)
+Collecting llama-cloud>=0.0.11 (from llama-index-indices-managed-llama-cloud>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_cloud-0.1.28-py3-none-any.whl.metadata (1.2 kB)
+Collecting llama-parse>=0.5.0 (from llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_parse-0.6.35-py3-none-any.whl.metadata (6.9 kB)
+Collecting llama-cloud-services>=0.6.35 (from llama-parse>=0.5.0->llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_cloud_services-0.6.35-py3-none-any.whl.metadata (3.4 kB)
+Collecting llama-cloud>=0.0.11 (from llama-index-indices-managed-llama-cloud>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_cloud-0.1.27-py3-none-any.whl.metadata (1.2 kB)
+Collecting llama-parse>=0.5.0 (from llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_parse-0.6.34-py3-none-any.whl.metadata (6.9 kB)
+Collecting llama-cloud-services>=0.6.32 (from llama-parse>=0.5.0->llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_cloud_services-0.6.34-py3-none-any.whl.metadata (3.4 kB)
+  Downloading llama_cloud_services-0.6.33-py3-none-any.whl.metadata (3.4 kB)
+  Downloading llama_cloud_services-0.6.32-py3-none-any.whl.metadata (3.4 kB)
+Collecting llama-parse>=0.5.0 (from llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_parse-0.6.33-py3-none-any.whl.metadata (6.9 kB)
+  Downloading llama_parse-0.6.32-py3-none-any.whl.metadata (6.9 kB)
+  Downloading llama_parse-0.6.31-py3-none-any.whl.metadata (6.9 kB)
+Collecting llama-cloud-services>=0.6.31 (from llama-parse>=0.5.0->llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_cloud_services-0.6.31-py3-none-any.whl.metadata (3.4 kB)
+Collecting llama-parse>=0.5.0 (from llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_parse-0.6.30-py3-none-any.whl.metadata (6.9 kB)
+Collecting llama-cloud-services>=0.6.30 (from llama-parse>=0.5.0->llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_cloud_services-0.6.30-py3-none-any.whl.metadata (3.4 kB)
+Collecting llama-parse>=0.5.0 (from llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_parse-0.6.28-py3-none-any.whl.metadata (6.9 kB)
+Collecting llama-cloud-services>=0.6.28 (from llama-parse>=0.5.0->llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_cloud_services-0.6.29-py3-none-any.whl.metadata (3.4 kB)
+  Downloading llama_cloud_services-0.6.28-py3-none-any.whl.metadata (3.4 kB)
+Collecting llama-parse>=0.5.0 (from llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_parse-0.6.27-py3-none-any.whl.metadata (6.9 kB)
+Collecting llama-cloud-services>=0.6.27 (from llama-parse>=0.5.0->llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_cloud_services-0.6.27-py3-none-any.whl.metadata (3.4 kB)
+Collecting llama-parse>=0.5.0 (from llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_parse-0.6.26-py3-none-any.whl.metadata (6.9 kB)
+Collecting llama-cloud-services>=0.6.26 (from llama-parse>=0.5.0->llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_cloud_services-0.6.26-py3-none-any.whl.metadata (3.4 kB)
+Collecting llama-parse>=0.5.0 (from llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_parse-0.6.25-py3-none-any.whl.metadata (6.9 kB)
+Collecting llama-cloud-services>=0.6.24 (from llama-parse>=0.5.0->llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_cloud_services-0.6.25-py3-none-any.whl.metadata (3.4 kB)
+  Downloading llama_cloud_services-0.6.24-py3-none-any.whl.metadata (3.4 kB)
+Collecting llama-parse>=0.5.0 (from llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_parse-0.6.24-py3-none-any.whl.metadata (6.9 kB)
+  Downloading llama_parse-0.6.23-py3-none-any.whl.metadata (6.9 kB)
+Collecting llama-cloud-services>=0.6.23 (from llama-parse>=0.5.0->llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_cloud_services-0.6.23-py3-none-any.whl.metadata (3.4 kB)
+Collecting llama-cloud>=0.0.11 (from llama-index-indices-managed-llama-cloud>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_cloud-0.1.22-py3-none-any.whl.metadata (1.2 kB)
+Collecting llama-parse>=0.5.0 (from llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_parse-0.6.22-py3-none-any.whl.metadata (6.9 kB)
+Collecting llama-cloud-services>=0.6.22 (from llama-parse>=0.5.0->llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_cloud_services-0.6.22-py3-none-any.whl.metadata (3.4 kB)
+Collecting llama-cloud>=0.0.11 (from llama-index-indices-managed-llama-cloud>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_cloud-0.1.19-py3-none-any.whl.metadata (902 bytes)
+Collecting llama-parse>=0.5.0 (from llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_parse-0.6.21-py3-none-any.whl.metadata (6.9 kB)
+Collecting llama-cloud-services>=0.6.21 (from llama-parse>=0.5.0->llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading llama_cloud_services-0.6.21-py3-none-any.whl.metadata (3.4 kB)
+Collecting platformdirs<5.0.0,>=4.3.7 (from llama-cloud-services>=0.6.21->llama-parse>=0.5.0->llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading platformdirs-4.3.8-py3-none-any.whl.metadata (12 kB)
+Collecting python-dotenv<2.0.0,>=1.0.1 (from llama-cloud-services>=0.6.21->llama-parse>=0.5.0->llama-index-readers-llama-parse>=0.3.0->llama-index==0.11.8->-r requirements.txt (line 3))
+  Downloading python_dotenv-1.1.1-py3-none-any.whl.metadata (24 kB)
+Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=10.11.0->typer<1.0,>=0.12->gradio==4.44.1->-r requirements.txt (line 9))
+  Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+Downloading ibm_watsonx_ai-1.1.2-py3-none-any.whl (966 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 966.6/966.6 kB 64.6 MB/s eta 0:00:00
+Downloading llama_index-0.11.8-py3-none-any.whl (6.8 kB)
+Downloading llama_index_core-0.11.8-py3-none-any.whl (1.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.6/1.6 MB 81.2 MB/s eta 0:00:00
+Downloading llama_index_llms_ibm-0.2.0-py3-none-any.whl (7.5 kB)
+Downloading llama_index_embeddings_ibm-0.2.0-py3-none-any.whl (6.2 kB)
+Downloading llama_index_readers_web-0.2.2-py3-none-any.whl (72 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━ 72.9/72.9 kB 6.3 MB/s eta 0:00:00
+Downloading requests-2.32.2-py3-none-any.whl (63 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━ 63.9/63.9 kB 7.8 MB/s eta 0:00:00
+Downloading gradio-4.44.1-py3-none-any.whl (18.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━ 18.1/18.1 MB 99.2 MB/s eta 0:00:00
+Downloading pydantic-2.10.6-py3-none-any.whl (431 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 431.7/431.7 kB 49.0 MB/s eta 0:00:00
+Downloading gradio_client-1.3.0-py3-none-any.whl (318 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 318.7/318.7 kB 40.3 MB/s eta 0:00:00
+Downloading pydantic_core-2.27.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 98.9 MB/s eta 0:00:00
+Downloading tomlkit-0.12.0-py3-none-any.whl (37 kB)
+Downloading aiofiles-23.2.1-py3-none-any.whl (15 kB)
+Downloading aiohttp-3.12.15-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (1.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 96.9 MB/s eta 0:00:00
+Downloading annotated_types-0.7.0-py3-none-any.whl (13 kB)
+Downloading anyio-4.10.0-py3-none-any.whl (107 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 107.2/107.2 kB 14.2 MB/s eta 0:00:00
+Downloading beautifulsoup4-4.13.4-py3-none-any.whl (187 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 187.3/187.3 kB 23.0 MB/s eta 0:00:00
+Downloading certifi-2025.8.3-py3-none-any.whl (161 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 161.2/161.2 kB 18.5 MB/s eta 0:00:00
+Downloading charset_normalizer-3.4.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (150 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 150.3/150.3 kB 20.3 MB/s eta 0:00:00
+Downloading chromedriver_autoinstaller-0.6.4-py3-none-any.whl (7.6 kB)
+Downloading Deprecated-1.2.18-py2.py3-none-any.whl (10.0 kB)
+Downloading dirtyjson-1.0.8-py3-none-any.whl (25 kB)
+Downloading fastapi-0.116.1-py3-none-any.whl (95 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━ 95.6/95.6 kB 11.6 MB/s eta 0:00:00
+Downloading fsspec-2025.7.0-py3-none-any.whl (199 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 199.6/199.6 kB 24.3 MB/s eta 0:00:00
+Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━ 73.5/73.5 kB 9.5 MB/s eta 0:00:00
+Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━ 78.8/78.8 kB 10.9 MB/s eta 0:00:00
+Downloading huggingface_hub-0.34.4-py3-none-any.whl (561 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 561.5/561.5 kB 54.8 MB/s eta 0:00:00
+Downloading idna-3.10-py3-none-any.whl (70 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━ 70.4/70.4 kB 8.5 MB/s eta 0:00:00
+Downloading importlib_resources-6.5.2-py3-none-any.whl (37 kB)
+Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 134.9/134.9 kB 15.9 MB/s eta 0:00:00
+Downloading llama_index_agent_openai-0.3.4-py3-none-any.whl (13 kB)
+Downloading llama_index_cli-0.3.1-py3-none-any.whl (27 kB)
+Downloading llama_index_embeddings_openai-0.2.5-py3-none-any.whl (6.1 kB)
+Downloading llama_index_indices_managed_llama_cloud-0.3.1-py3-none-any.whl (10 kB)
+Downloading llama_index_legacy-0.9.48.post4-py3-none-any.whl (1.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 75.0 MB/s eta 0:00:00
+Downloading llama_index_llms_openai-0.2.16-py3-none-any.whl (13 kB)
+Downloading llama_index_multi_modal_llms_openai-0.2.3-py3-none-any.whl (5.9 kB)
+Downloading llama_index_program_openai-0.2.0-py3-none-any.whl (5.3 kB)
+Downloading llama_index_question_gen_openai-0.2.0-py3-none-any.whl (2.9 kB)
+Downloading llama_index_readers_file-0.2.2-py3-none-any.whl (38 kB)
+Downloading llama_index_readers_llama_parse-0.3.0-py3-none-any.whl (2.5 kB)
+Downloading MarkupSafe-2.1.5-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (28 kB)
+Downloading matplotlib-3.10.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (8.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.7/8.7 MB 123.0 MB/s eta 0:00:00
+Downloading nest_asyncio-1.6.0-py3-none-any.whl (5.2 kB)
+Downloading networkx-3.5-py3-none-any.whl (2.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 92.6 MB/s eta 0:00:00
+Downloading newspaper3k-0.2.8-py3-none-any.whl (211 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 211.1/211.1 kB 27.9 MB/s eta 0:00:00
+Downloading nltk-3.9.1-py3-none-any.whl (1.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 83.7 MB/s eta 0:00:00
+Downloading numpy-1.26.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (18.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━ 18.3/18.3 MB 122.5 MB/s eta 0:00:00
+Downloading orjson-3.11.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (130 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 130.9/130.9 kB 17.2 MB/s eta 0:00:00
+Downloading packaging-25.0-py3-none-any.whl (66 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━ 66.5/66.5 kB 8.7 MB/s eta 0:00:00
+Downloading pandas-2.1.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (12.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━ 12.2/12.2 MB 126.0 MB/s eta 0:00:00
+Downloading pillow-10.4.0-cp311-cp311-manylinux_2_28_x86_64.whl (4.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.5/4.5 MB 117.6 MB/s eta 0:00:00
+Downloading playwright-1.54.0-py3-none-manylinux1_x86_64.whl (45.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.9/45.9 MB 23.6 MB/s eta 0:00:00
+Downloading python_multipart-0.0.20-py3-none-any.whl (24 kB)
+Downloading PyYAML-6.0.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (762 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 763.0/763.0 kB 69.4 MB/s eta 0:00:00
+Downloading ruff-0.12.8-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (12.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 47.6 MB/s eta 0:00:00
+Downloading selenium-4.34.2-py3-none-any.whl (9.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.4/9.4 MB 51.3 MB/s eta 0:00:00
+Downloading semantic_version-2.10.0-py2.py3-none-any.whl (15 kB)
+Downloading sqlalchemy-2.0.42-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.3/3.3 MB 59.5 MB/s eta 0:00:00
+Downloading tenacity-8.5.0-py3-none-any.whl (28 kB)
+Downloading tiktoken-0.11.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (1.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 68.0 MB/s eta 0:00:00
+Downloading tqdm-4.67.1-py3-none-any.whl (78 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━ 78.5/78.5 kB 6.5 MB/s eta 0:00:00
+Downloading typer-0.16.0-py3-none-any.whl (46 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━ 46.3/46.3 kB 5.7 MB/s eta 0:00:00
+Downloading typing_extensions-4.14.1-py3-none-any.whl (43 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43.9/43.9 kB 5.4 MB/s eta 0:00:00
+Downloading typing_inspect-0.9.0-py3-none-any.whl (8.8 kB)
+Downloading urllib3-2.5.0-py3-none-any.whl (129 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 129.8/129.8 kB 14.8 MB/s eta 0:00:00
+Downloading uvicorn-0.35.0-py3-none-any.whl (66 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━ 66.4/66.4 kB 5.8 MB/s eta 0:00:00
+Downloading wrapt-1.17.2-cp311-cp311-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl (83 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━ 83.2/83.2 kB 3.3 MB/s eta 0:00:00
+Downloading dataclasses_json-0.6.7-py3-none-any.whl (28 kB)
+Downloading ffmpy-0.6.1-py3-none-any.whl (5.5 kB)
+Downloading importlib_metadata-8.7.0-py3-none-any.whl (27 kB)
+Downloading lomond-0.3.3-py2.py3-none-any.whl (35 kB)
+Downloading pydub-0.25.1-py2.py3-none-any.whl (32 kB)
+Downloading tabulate-0.9.0-py3-none-any.whl (35 kB)
+Downloading aiohappyeyeballs-2.6.1-py3-none-any.whl (15 kB)
+Downloading aiosignal-1.4.0-py3-none-any.whl (7.5 kB)
+Downloading attrs-25.3.0-py3-none-any.whl (63 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━ 63.8/63.8 kB 8.7 MB/s eta 0:00:00
+Downloading click-8.2.1-py3-none-any.whl (102 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 102.2/102.2 kB 10.8 MB/s eta 0:00:00
+Downloading contourpy-1.3.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (355 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 355.2/355.2 kB 31.0 MB/s eta 0:00:00
+Downloading cssselect-1.3.0-py3-none-any.whl (18 kB)
+Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading feedparser-6.0.11-py3-none-any.whl (81 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━ 81.3/81.3 kB 7.9 MB/s eta 0:00:00
+Downloading fonttools-4.59.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (5.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.0/5.0 MB 123.7 MB/s eta 0:00:00
+Downloading frozenlist-1.7.0-cp311-cp311-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl (235 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 235.3/235.3 kB 29.4 MB/s eta 0:00:00
+Downloading greenlet-3.2.4-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (587 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 587.7/587.7 kB 54.2 MB/s eta 0:00:00
+Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+Downloading hf_xet-1.1.7-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.2/3.2 MB 116.9 MB/s eta 0:00:00
+Downloading jmespath-1.0.1-py3-none-any.whl (20 kB)
+Downloading kiwisolver-1.4.8-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (1.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 91.4 MB/s eta 0:00:00
+Downloading llama_parse-0.6.21-py3-none-any.whl (4.9 kB)
+Downloading llama_cloud_services-0.6.21-py3-none-any.whl (37 kB)
+Downloading llama_cloud-0.1.19-py3-none-any.whl (263 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 263.6/263.6 kB 30.6 MB/s eta 0:00:00
+Downloading lxml-6.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (5.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.2/5.2 MB 122.4 MB/s eta 0:00:00
+Downloading marshmallow-3.26.1-py3-none-any.whl (50 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━ 50.9/50.9 kB 7.2 MB/s eta 0:00:00
+Downloading multidict-6.6.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (246 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 246.6/246.6 kB 29.1 MB/s eta 0:00:00
+Downloading mypy_extensions-1.1.0-py3-none-any.whl (5.0 kB)
+Downloading openai-1.99.6-py3-none-any.whl (786 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 786.3/786.3 kB 62.4 MB/s eta 0:00:00
+Downloading propcache-0.3.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (213 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 213.5/213.5 kB 10.9 MB/s eta 0:00:00
+Downloading pyee-13.0.0-py3-none-any.whl (15 kB)
+Downloading pyparsing-3.2.3-py3-none-any.whl (111 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 111.1/111.1 kB 10.6 MB/s eta 0:00:00
+Downloading pypdf-4.3.1-py3-none-any.whl (295 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 295.8/295.8 kB 27.1 MB/s eta 0:00:00
+Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 229.9/229.9 kB 25.6 MB/s eta 0:00:00
+Downloading pytz-2025.2-py2.py3-none-any.whl (509 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 509.2/509.2 kB 52.4 MB/s eta 0:00:00
+Downloading regex-2025.7.34-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (798 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 798.9/798.9 kB 67.9 MB/s eta 0:00:00
+Downloading rich-14.1.0-py3-none-any.whl (243 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 243.4/243.4 kB 25.0 MB/s eta 0:00:00
+Downloading shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+Downloading sniffio-1.3.1-py3-none-any.whl (10 kB)
+Downloading soupsieve-2.7-py3-none-any.whl (36 kB)
+Downloading starlette-0.47.2-py3-none-any.whl (72 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━ 73.0/73.0 kB 6.6 MB/s eta 0:00:00
+Downloading striprtf-0.0.26-py3-none-any.whl (6.9 kB)
+Downloading tldextract-5.3.0-py3-none-any.whl (107 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━ 107.4/107.4 kB 9.8 MB/s eta 0:00:00
+Downloading filelock-3.18.0-py3-none-any.whl (16 kB)
+Downloading trio-0.30.0-py3-none-any.whl (499 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 499.2/499.2 kB 47.1 MB/s eta 0:00:00
+Downloading trio_websocket-0.12.2-py3-none-any.whl (21 kB)
+Downloading tzdata-2025.2-py2.py3-none-any.whl (347 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 347.8/347.8 kB 29.7 MB/s eta 0:00:00
+Downloading websocket_client-1.8.0-py3-none-any.whl (58 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58.8/58.8 kB 6.9 MB/s eta 0:00:00
+Downloading websockets-12.0-cp311-cp311-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl (130 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 130.9/130.9 kB 14.3 MB/s eta 0:00:00
+Downloading yarl-1.20.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (348 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 349.0/349.0 kB 30.0 MB/s eta 0:00:00
+Downloading zipp-3.23.0-py3-none-any.whl (10 kB)
+Downloading joblib-1.5.1-py3-none-any.whl (307 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 307.7/307.7 kB 33.6 MB/s eta 0:00:00
+Downloading distro-1.9.0-py3-none-any.whl (20 kB)
+Downloading jiter-0.10.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (352 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━ 352.2/352.2 kB 26.5 MB/s eta 0:00:00
+Downloading markdown_it_py-3.0.0-py3-none-any.whl (87 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━ 87.5/87.5 kB 10.0 MB/s eta 0:00:00
+Downloading outcome-1.3.0.post0-py2.py3-none-any.whl (10 kB)
+Downloading pygments-2.19.2-py3-none-any.whl (1.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 75.2 MB/s eta 0:00:00
+Downloading PySocks-1.7.1-py3-none-any.whl (16 kB)
+Downloading requests_file-2.1.0-py2.py3-none-any.whl (4.2 kB)
+Downloading wsproto-1.2.0-py3-none-any.whl (24 kB)
+Downloading sortedcontainers-2.4.0-py2.py3-none-any.whl (29 kB)
+Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Downloading platformdirs-4.3.8-py3-none-any.whl (18 kB)
+Downloading python_dotenv-1.1.1-py3-none-any.whl (20 kB)
+Building wheels for collected packages: html2text, ibm-cos-sdk, ibm-cos-sdk-core, ibm-cos-sdk-s3transfer, tinysegmenter, spider-client, feedfinder2, jieba3k, sgmllib3k
+  Building wheel for html2text (pyproject.toml) ... done
+  Created wheel for html2text: filename=html2text-2024.2.26-py3-none-any.whl size=33168 sha256=bb9a51d5867209408f0871f4d4eb50a92217f4b1af88c5ae4f8ce0e95dd30cce
+  Stored in directory: /home/theia/.cache/pip/wheels/23/58/7c/d9c8c4d924a1ac2b621add1b2c1d30b639629a33cfdfde6a45
+  Building wheel for ibm-cos-sdk (pyproject.toml) ... done
+  Created wheel for ibm-cos-sdk: filename=ibm_cos_sdk-2.13.6-py3-none-any.whl size=77322 sha256=43ec4982988976d06d93f7bae196b54e2920ff2d19976fc4fd4d7925245ee34e
+  Stored in directory: /home/theia/.cache/pip/wheels/17/8c/76/f9472a53a2a80da414dd53ca55f08dbfe48ed6de76e51e3d5f
+  Building wheel for ibm-cos-sdk-core (pyproject.toml) ... done
+  Created wheel for ibm-cos-sdk-core: filename=ibm_cos_sdk_core-2.13.6-py3-none-any.whl size=661566 sha256=4d50b506136cdf64c1cf9674ed9fb38802bad68f8fe44f60b2c3126acffe1c3d
+  Stored in directory: /home/theia/.cache/pip/wheels/ec/8e/58/e0fdc8135343f394de9c98a48ed20adf698600e01b16ea46bc
+  Building wheel for ibm-cos-sdk-s3transfer (pyproject.toml) ... done
+  Created wheel for ibm-cos-sdk-s3transfer: filename=ibm_cos_sdk_s3transfer-2.13.6-py3-none-any.whl size=90308 sha256=817c6c19e52729934765776840a37039aa7a1f4664fbaf1af6978217dd5e9414
+  Stored in directory: /home/theia/.cache/pip/wheels/52/71/63/176f15a501fd18265938e1c0b2928f9f380b96e3fc15680c80
+  Building wheel for tinysegmenter (pyproject.toml) ... done
+  Created wheel for tinysegmenter: filename=tinysegmenter-0.3-py3-none-any.whl size=13634 sha256=5575f07fae0c37bbf69cada7dbca12e83393c8ae8ea69e400b13442699002d1a
+  Stored in directory: /home/theia/.cache/pip/wheels/fc/ab/f8/cce3a9ae6d828bd346be695f7ff54612cd22b7cbd7208d68f3
+  Building wheel for spider-client (pyproject.toml) ... done
+  Created wheel for spider-client: filename=spider_client-0.0.27-py3-none-any.whl size=6052 sha256=501c9bd8eb176a4c4749a2ea983405e299cc2496d309ffd366efd3b48fdcff3d
+  Stored in directory: /home/theia/.cache/pip/wheels/72/73/17/fab0356e5eec634ef9f9d0bdec011743f48ef380ee7307804f
+  Building wheel for feedfinder2 (pyproject.toml) ... done
+  Created wheel for feedfinder2: filename=feedfinder2-0.0.4-py3-none-any.whl size=3393 sha256=7662ff4a65d194081200670aea6f624c78fd957463a1362c6c6201cfb18b7bed
+  Stored in directory: /home/theia/.cache/pip/wheels/80/d5/72/9cd9eccc819636436c6a6e59c22a0fb1ec167beef141f56491
+  Building wheel for jieba3k (pyproject.toml) ... done
+  Created wheel for jieba3k: filename=jieba3k-0.35.1-py3-none-any.whl size=7398402 sha256=bd4375af20835b8fbfe531e46b80abb607a38f6b5c53b5e7eda9f384f9dacb66
+  Stored in directory: /home/theia/.cache/pip/wheels/3a/a1/46/8e68055c1713f9c4598774c15ad0541f26d5425ee7423b6493
+  Building wheel for sgmllib3k (pyproject.toml) ... done
+  Created wheel for sgmllib3k: filename=sgmllib3k-1.0.0-py3-none-any.whl size=6089 sha256=18406d7864bcec8edc2e94bb54c25cee5e2330df3e8fa7d690f2ef080ac21530
+  Stored in directory: /home/theia/.cache/pip/wheels/3b/25/2a/105d6a15df6914f4d15047691c6c28f9052cc1173e40285d03
+Successfully built html2text ibm-cos-sdk ibm-cos-sdk-core ibm-cos-sdk-s3transfer tinysegmenter spider-client feedfinder2 jieba3k sgmllib3k
+Installing collected packages: tinysegmenter, striprtf, sortedcontainers, sgmllib3k, pytz, pydub, jieba3k, dirtyjson, zipp, wrapt, websockets, websocket-client, urllib3, tzdata, typing-extensions, tqdm, tomlkit, tenacity, tabulate, soupsieve, sniffio, six, shellingham, semantic-version, ruff, regex, PyYAML, python-multipart, python-dotenv, pysocks, pypdf, pyparsing, pygments, propcache, platformdirs, pillow, packaging, orjson, numpy, networkx, nest-asyncio, mypy-extensions, multidict, mdurl, markupsafe, lxml, kiwisolver, joblib, jmespath, jiter, importlib-resources, idna, html2text, hf-xet, h11, greenlet, fsspec, frozenlist, fonttools, filelock, ffmpy, feedparser, distro, cycler, cssselect, click, charset-normalizer, certifi, attrs, annotated-types, aiohappyeyeballs, aiofiles, yarl, wsproto, uvicorn, typing-inspect, SQLAlchemy, requests, python-dateutil, pyee, pydantic-core, outcome, nltk, marshmallow, markdown-it-py, lomond, jinja2, importlib-metadata, httpcore, deprecated, contourpy, chromedriver-autoinstaller, beautifulsoup4, anyio, aiosignal, trio, tiktoken, starlette, spider-client, rich, requests-file, pydantic, playwright, pandas, matplotlib, ibm-cos-sdk-core, huggingface-hub, httpx, feedfinder2, dataclasses-json, aiohttp, typer, trio-websocket, tldextract, openai, llama-index-core, llama-cloud, ibm-cos-sdk-s3transfer, gradio-client, fastapi, selenium, newspaper3k, llama-index-readers-file, llama-index-llms-openai, llama-index-legacy, llama-index-indices-managed-llama-cloud, llama-index-embeddings-openai, llama-cloud-services, ibm-cos-sdk, gradio, llama-parse, llama-index-readers-web, llama-index-multi-modal-llms-openai, llama-index-cli, llama-index-agent-openai, ibm-watsonx-ai, llama-index-readers-llama-parse, llama-index-program-openai, llama-index-llms-ibm, llama-index-embeddings-ibm, llama-index-question-gen-openai, llama-index
+Successfully installed PyYAML-6.0.2 SQLAlchemy-2.0.42 aiofiles-23.2.1 aiohappyeyeballs-2.6.1 aiohttp-3.12.15 aiosignal-1.4.0 annotated-types-0.7.0 anyio-4.10.0 attrs-25.3.0 beautifulsoup4-4.13.4 certifi-2025.8.3 charset-normalizer-3.4.3 chromedriver-autoinstaller-0.6.4 click-8.2.1 contourpy-1.3.3 cssselect-1.3.0 cycler-0.12.1 dataclasses-json-0.6.7 deprecated-1.2.18 dirtyjson-1.0.8 distro-1.9.0 fastapi-0.116.1 feedfinder2-0.0.4 feedparser-6.0.11 ffmpy-0.6.1 filelock-3.18.0 fonttools-4.59.0 frozenlist-1.7.0 fsspec-2025.7.0 gradio-4.44.1 gradio-client-1.3.0 greenlet-3.2.4 h11-0.16.0 hf-xet-1.1.7 html2text-2024.2.26 httpcore-1.0.9 httpx-0.28.1 huggingface-hub-0.34.4 ibm-cos-sdk-2.13.6 ibm-cos-sdk-core-2.13.6 ibm-cos-sdk-s3transfer-2.13.6 ibm-watsonx-ai-1.1.2 idna-3.10 importlib-metadata-8.7.0 importlib-resources-6.5.2 jieba3k-0.35.1 jinja2-3.1.6 jiter-0.10.0 jmespath-1.0.1 joblib-1.5.1 kiwisolver-1.4.8 llama-cloud-0.1.19 llama-cloud-services-0.6.21 llama-index-0.11.8 llama-index-agent-openai-0.3.4 llama-index-cli-0.3.1 llama-index-core-0.11.8 llama-index-embeddings-ibm-0.2.0 llama-index-embeddings-openai-0.2.5 llama-index-indices-managed-llama-cloud-0.3.1 llama-index-legacy-0.9.48.post4 llama-index-llms-ibm-0.2.0 llama-index-llms-openai-0.2.16 llama-index-multi-modal-llms-openai-0.2.3 llama-index-program-openai-0.2.0 llama-index-question-gen-openai-0.2.0 llama-index-readers-file-0.2.2 llama-index-readers-llama-parse-0.3.0 llama-index-readers-web-0.2.2 llama-parse-0.6.21 lomond-0.3.3 lxml-6.0.0 markdown-it-py-3.0.0 markupsafe-2.1.5 marshmallow-3.26.1 matplotlib-3.10.5 mdurl-0.1.2 multidict-6.6.3 mypy-extensions-1.1.0 nest-asyncio-1.6.0 networkx-3.5 newspaper3k-0.2.8 nltk-3.9.1 numpy-1.26.4 openai-1.99.6 orjson-3.11.1 outcome-1.3.0.post0 packaging-25.0 pandas-2.1.4 pillow-10.4.0 platformdirs-4.3.8 playwright-1.54.0 propcache-0.3.2 pydantic-2.10.6 pydantic-core-2.27.2 pydub-0.25.1 pyee-13.0.0 pygments-2.19.2 pyparsing-3.2.3 pypdf-4.3.1 pysocks-1.7.1 python-dateutil-2.9.0.post0 python-dotenv-1.1.1 python-multipart-0.0.20 pytz-2025.2 regex-2025.7.34 requests-2.32.2 requests-file-2.1.0 rich-14.1.0 ruff-0.12.8 selenium-4.34.2 semantic-version-2.10.0 sgmllib3k-1.0.0 shellingham-1.5.4 six-1.17.0 sniffio-1.3.1 sortedcontainers-2.4.0 soupsieve-2.7 spider-client-0.0.27 starlette-0.47.2 striprtf-0.0.26 tabulate-0.9.0 tenacity-8.5.0 tiktoken-0.11.0 tinysegmenter-0.3 tldextract-5.3.0 tomlkit-0.12.0 tqdm-4.67.1 trio-0.30.0 trio-websocket-0.12.2 typer-0.16.0 typing-extensions-4.14.1 typing-inspect-0.9.0 tzdata-2025.2 urllib3-2.5.0 uvicorn-0.35.0 websocket-client-1.8.0 websockets-12.0 wrapt-1.17.2 wsproto-1.2.0 yarl-1.20.1 zipp-3.23.0
+
+[notice] A new release of pip is available: 24.0 -> 25.2
+[notice] To update, run: pip install --upgrade pip
+(venv) theia@theia-advaittilak:/home/project/icebreaker$ python test_config.py
+Initial Facts Template defined: True
+User Question Template defined: True
+Chunk Size: 500
+Similarity Top K: 7
+(venv) theia@theia-advaittilak:/hom
+(venv) theia@theia-advaittilak:/home
+(venv) theia@theia-advaittilak:/home/project/icebreaker$ python main.py --mock
+  File "/home/project/icebreaker/main.py", line 34
+    try:
+IndentationError: unexpected indent
+(venv) theia@theia-advaittilak:/home/project/icebreaker$ python main.py --mock
+Traceback (most recent call last):
+  File "/home/project/icebreaker/main.py", line 8, in <module>
+    from modules.data_extraction import extract_linkedin_profile
+  File "/home/project/icebreaker/modules/__init__.py", line 12, in <module>
+    from modules.data_processing import split_profile_data, create_vector_database, verify_embeddings
+  File "/home/project/icebreaker/modules/data_processing.py", line 24
+    try:
+        ^
+IndentationError: unindent does not match any outer indentation level
+(venv) theia@theia-advaittilak:/home/project/icebreaker$ python main.py --mock
+Traceback (most recent call last):
+  File "/home/project/icebreaker/main.py", line 8, in <module>
+    from modules.data_extraction import extract_linkedin_profile
+  File "/home/project/icebreaker/modules/__init__.py", line 12, in <module>
+    from modules.data_processing import split_profile_data, create_vector_database, verify_embeddings
+  File "/home/project/icebreaker/modules/data_processing.py", line 10, in <module>
+    from modules.llm_interface import create_watsonx_embedding
+  File "/home/project/icebreaker/modules/llm_interface.py", line 20
+    watsonx_embedding = WatsonxEmbeddings(
+                                          ^
+IndentationError: unindent does not match any outer indentation level
+(venv) theia@theia-advaittilak:/home/project/icebreaker$ python main.py --mock
+Traceback (most recent call last):
+  File "/home/project/icebreaker/main.py", line 8, in <module>
+    from modules.data_extraction import extract_linkedin_profile
+  File "/home/project/icebreaker/modules/__init__.py", line 14, in <module>
+    from modules.query_engine import generate_initial_facts, answer_user_query
+  File "/home/project/icebreaker/modules/query_engine.py", line 29
+    facts_prompt= PromptTemplate(template=config.INITIAL_FACTS_TEMPLATE)
+                                                                        ^
+IndentationError: unindent does not match any outer indentation level
+(venv) theia@theia-advaittilak:/home/project/icebreaker$ python main.py --mock
+Traceback (most recent call last):
+  File "/home/project/icebreaker/main.py", line 8, in <module>
+    from modules.data_extraction import extract_linkedin_profile
+  File "/home/project/icebreaker/modules/__init__.py", line 14, in <module>
+    from modules.query_engine import generate_initial_facts, answer_user_query
+  File "/home/project/icebreaker/modules/query_engine.py", line 34
+    llm = wastonx_llm
+          ^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+(venv) theia@theia-advaittilak:/home/project/icebreaker$ python main.py --mock
+Traceback (most recent call last):
+  File "/home/project/icebreaker/main.py", line 8, in <module>
+    from modules.data_extraction import extract_linkedin_profile
+  File "/home/project/icebreaker/modules/__init__.py", line 14, in <module>
+    from modules.query_engine import generate_initial_facts, answer_user_query
+  File "/home/project/icebreaker/modules/query_engine.py", line 78
+    return answer
+IndentationError: unexpected indent
+(venv) theia@theia-advaittilak:/home/project/icebreaker$ python main.py --mock
+Enter LinkedIn profile URL (or press Enter to use mock data): 
+2025-08-10 17:12:08,015 - modules.data_extraction - INFO - Using mock data from a premade JSON file...
+2025-08-10 17:12:08,145 - modules.data_extraction - INFO - Received response at 0.13 seconds...
+2025-08-10 17:12:08,336 - modules.data_processing - INFO - Created 17 nodes from profile data
+2025-08-10 17:12:09,067 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+2025-08-10 17:12:09,281 - modules.llm_interface - INFO - Created Watsonx Embedding model: ibm/slate-125m-english-rtrvr
+Generating embeddings:   0%|                                              | 0/17 [00:00<?, ?it/s]2025-08-10 17:12:09,743 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished generate for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/text/embeddings?version=2024-07-18'
+Generating embeddings:  59%|█████████████████████▊               | 10/17 [00:00<00:00, 22.19it/s]2025-08-10 17:12:10,125 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished generate for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/text/embeddings?version=2024-07-18'
+Generating embeddings: 100%|█████████████████████████████████████| 17/17 [00:00<00:00, 20.40it/s]
+2025-08-10 17:12:10,134 - modules.data_processing - INFO - Vector database created successfully
+2025-08-10 17:12:10,134 - modules.data_processing - INFO - All node embeddings are valid
+2025-08-10 17:12:10,447 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+2025-08-10 17:12:10,985 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get available foundation models for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2024-07-18&project_id=skills-network&filters=function_text_generation%2C%21lifecycle_withdrawn%3Aand&limit=200'
+2025-08-10 17:12:11,305 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get next details for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2024-07-18&project_id=skills-network&filters=function_text_generation%2C%21lifecycle_withdrawn%3Aand&limit=200'
+2025-08-10 17:12:11,314 - modules.llm_interface - INFO - Created Watsonx LLM model: ibm/granite-3-2-8b-instruct
+2025-08-10 17:12:11,314 - modules.query_engine - ERROR - Error in generate_initial_facts: name 'watsonx_llm' is not defined
+
+Here are 3 interesting facts about this person:
+Failed to get an facts.
+
+You can now ask more in-depth questions about this person. Type 'exit', 'quit', or 'bye' to quit.
+You: bye
+Bot: Goodbye!
+(venv) theia@theia-advaittilak:/home/project/icebreaker$ python main.py --mock
+Enter LinkedIn profile URL (or press Enter to use mock data): 
+2025-08-10 17:14:34,789 - modules.data_extraction - INFO - Using mock data from a premade JSON file...
+2025-08-10 17:14:34,898 - modules.data_extraction - INFO - Received response at 0.11 seconds...
+2025-08-10 17:14:35,083 - modules.data_processing - INFO - Created 17 nodes from profile data
+2025-08-10 17:14:35,358 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+2025-08-10 17:14:35,573 - modules.llm_interface - INFO - Created Watsonx Embedding model: ibm/slate-125m-english-rtrvr
+Generating embeddings:   0%|                                  | 0/17 [00:00<?, ?it/s]2025-08-10 17:14:36,052 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished generate for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/text/embeddings?version=2024-07-18'
+Generating embeddings:  59%|██████████████▋          | 10/17 [00:00<00:00, 21.04it/s]2025-08-10 17:14:36,419 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished generate for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/text/embeddings?version=2024-07-18'
+Generating embeddings: 100%|█████████████████████████| 17/17 [00:00<00:00, 20.20it/s]
+2025-08-10 17:14:36,425 - modules.data_processing - INFO - Vector database created successfully
+2025-08-10 17:14:36,425 - modules.data_processing - INFO - All node embeddings are valid
+2025-08-10 17:14:36,745 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+2025-08-10 17:14:37,688 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get available foundation models for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2024-07-18&project_id=skills-network&filters=function_text_generation%2C%21lifecycle_withdrawn%3Aand&limit=200'
+2025-08-10 17:14:38,023 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get next details for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2024-07-18&project_id=skills-network&filters=function_text_generation%2C%21lifecycle_withdrawn%3Aand&limit=200'
+2025-08-10 17:14:38,033 - modules.llm_interface - INFO - Created Watsonx LLM model: ibm/granite-3-2-8b-instruct
+2025-08-10 17:14:38,034 - modules.query_engine - ERROR - Error in generate_initial_facts: name 'watsonx_llm' is not defined
+
+Here are 3 interesting facts about this person:
+Failed to get an facts.
+
+You can now ask more in-depth questions about this person. Type 'exit', 'quit', or 'bye' to quit.
+You: bye
+Bot: Goodbye!
+(venv) theia@theia-advaittilak:/home/project/icebreaker$ python main.py --mock
+Enter LinkedIn profile URL (or press Enter to use mock data): 
+2025-08-10 17:15:38,885 - modules.data_extraction - INFO - Using mock data from a premade JSON file...
+2025-08-10 17:15:38,985 - modules.data_extraction - INFO - Received response at 0.10 seconds...
+2025-08-10 17:15:39,178 - modules.data_processing - INFO - Created 17 nodes from profile data
+2025-08-10 17:15:39,464 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+2025-08-10 17:15:39,678 - modules.llm_interface - INFO - Created Watsonx Embedding model: ibm/slate-125m-english-rtrvr
+Generating embeddings:   0%|                                  | 0/17 [00:00<?, ?it/s]2025-08-10 17:15:40,168 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished generate for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/text/embeddings?version=2024-07-18'
+Generating embeddings:  59%|██████████████▋          | 10/17 [00:00<00:00, 20.72it/s]2025-08-10 17:15:40,669 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished generate for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/text/embeddings?version=2024-07-18'
+Generating embeddings: 100%|█████████████████████████| 17/17 [00:00<00:00, 17.29it/s]
+2025-08-10 17:15:40,676 - modules.data_processing - INFO - Vector database created successfully
+2025-08-10 17:15:40,676 - modules.data_processing - INFO - All node embeddings are valid
+2025-08-10 17:15:40,983 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+2025-08-10 17:15:41,562 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get available foundation models for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2024-07-18&project_id=skills-network&filters=function_text_generation%2C%21lifecycle_withdrawn%3Aand&limit=200'
+2025-08-10 17:15:41,906 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get next details for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2024-07-18&project_id=skills-network&filters=function_text_generation%2C%21lifecycle_withdrawn%3Aand&limit=200'
+2025-08-10 17:15:41,918 - modules.llm_interface - INFO - Created Watsonx LLM model: ibm/granite-3-2-8b-instruct
+2025-08-10 17:15:41,919 - modules.query_engine - ERROR - Error in generate_initial_facts: name 'watsonx_llm' is not defined
+
+Here are 3 interesting facts about this person:
+Failed to get an facts.
+
+You can now ask more in-depth questions about this person. Type 'exit', 'quit', or 'bye' to quit.
+You: bye
+Bot: Goodbye!
+(venv) theia@theia-advaittilak:/home/project/icebreaker$ python main.py --mock
+Enter LinkedIn profile URL (or press Enter to use mock data): 
+2025-08-10 17:16:50,800 - modules.data_extraction - INFO - Using mock data from a premade JSON file...
+2025-08-10 17:16:50,899 - modules.data_extraction - INFO - Received response at 0.10 seconds...
+2025-08-10 17:16:51,086 - modules.data_processing - INFO - Created 17 nodes from profile data
+2025-08-10 17:16:51,361 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+2025-08-10 17:16:51,628 - modules.llm_interface - INFO - Created Watsonx Embedding model: ibm/slate-125m-english-rtrvr
+Generating embeddings:   0%|                                  | 0/17 [00:00<?, ?it/s]2025-08-10 17:16:52,036 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished generate for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/text/embeddings?version=2024-07-18'
+Generating embeddings:  59%|██████████████▋          | 10/17 [00:00<00:00, 25.24it/s]2025-08-10 17:16:52,453 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished generate for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/text/embeddings?version=2024-07-18'
+Generating embeddings: 100%|█████████████████████████| 17/17 [00:00<00:00, 20.90it/s]
+2025-08-10 17:16:52,460 - modules.data_processing - INFO - Vector database created successfully
+2025-08-10 17:16:52,460 - modules.data_processing - INFO - All node embeddings are valid
+2025-08-10 17:16:52,731 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+2025-08-10 17:16:53,282 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get available foundation models for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2024-07-18&project_id=skills-network&filters=function_text_generation%2C%21lifecycle_withdrawn%3Aand&limit=200'
+2025-08-10 17:16:53,611 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get next details for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2024-07-18&project_id=skills-network&filters=function_text_generation%2C%21lifecycle_withdrawn%3Aand&limit=200'
+2025-08-10 17:16:53,619 - modules.llm_interface - INFO - Created Watsonx LLM model: ibm/granite-3-2-8b-instruct
+2025-08-10 17:16:54,149 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get next details for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2024-07-18&project_id=skills-network&filters=function_text_generation%2C%21lifecycle_withdrawn%3Aand&limit=200'
+2025-08-10 17:16:54,320 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished generate for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/text/embeddings?version=2024-07-18'
+2025-08-10 17:16:58,281 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished generate for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/text/generation?version=2024-07-18'
+
+Here are 3 interesting facts about this person:
+
+1. Role and Responsibilities at IBM: The person holds the position of Director & CTO, IBM Skills Network, where their primary responsibility is to push frontiers of technology to create next generation products. These products are aimed at helping people develop skills in various areas such as AI, Data Science, Cloud-native Development, DevOps, Data Engineering, Big Data, Data Analytics, and Cybersecurity. Their role involves a strong focus on value creation using technology rather than the technology itself, indicating a customer-centric approach to product development.
+
+2. Experience in Developer Advocacy and Engagement: As part of their role at IBM, the person was involved in cultivating the current and next generation developer community. They developed a platform called IM Demo Cloud, which provides immediate access to completely configured multi-server, multi-product environments that mirror potential production deployment of technologies and products being evaluated. This platform has been adopted by over 250 IBM and business partners, demonstrating its success in streamlining the evaluation process for IBM Big Data and other Information Management projects.
+
+3. Educational Background and Passion for Innovation: The person's educational background is in Computer Science, having earned an Honours BSc from York University from 1982 to 1985. This STEM background has likely contributed to their success in technology roles. The context also highlights their passion for innovation, as evidenced by their pursuit of the "next big thing" in technology, constant search for new projects, and fostering an environment where team members are encouraged to learn, explore, and even fail. This passion for innovation is reflected in their successful projects and the commendations they've received from colleagues, who highlight their ability to build and motivate small yet highly effective teams that exceed expectations and drive results.
+
+You can now ask more in-depth questions about this person. Type 'exit', 'quit', or 'bye' to quit.
+You: What are 3 stand out qualities about this person?
+2025-08-10 17:17:57,222 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+2025-08-10 17:17:57,730 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get available foundation models for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2024-07-18&project_id=skills-network&filters=function_text_generation%2C%21lifecycle_withdrawn%3Aand&limit=200'
+2025-08-10 17:17:58,367 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get next details for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2024-07-18&project_id=skills-network&filters=function_text_generation%2C%21lifecycle_withdrawn%3Aand&limit=200'
+2025-08-10 17:17:58,374 - modules.llm_interface - INFO - Created Watsonx LLM model: ibm/granite-3-2-8b-instruct
+2025-08-10 17:17:58,669 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished generate for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/text/embeddings?version=2024-07-18'
+2025-08-10 17:17:58,962 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get next details for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2024-07-18&project_id=skills-network&filters=function_text_generation%2C%21lifecycle_withdrawn%3Aand&limit=200'
+2025-08-10 17:17:59,224 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished generate for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/text/embeddings?version=2024-07-18'
+2025-08-10 17:18:01,776 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished generate for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/text/generation?version=2024-07-18'
+Bot: 1. Passion for Innovation: This person is known for their passion to innovate, as evidenced by their role as Director, Cloud & Mobile Information Management at IBM. They were constantly at the forefront of thought leadership in areas such as cloud, AI, and blockchain. They also demonstrated this quality by pushing their team beyond their comfort zones and teaching them how to formulate new projects, manage relationships, and build-measure-learn.
+
+2. Excellent Leadership and Management Skills: This individual is highly regarded as a great manager and passionate leader. They have a talent for building and motivating small but extremely effective A-teams who exceed expectations and beat metrics. They are also known for their ability to recognize and take care of their team, creating an environment where everyone feels safe to learn, explore, and even fail.
+
+3. Expertise in AI, Database Systems, Big Data, and Cloud Computing: This person has a strong background in AI, database systems, big data, and cloud computing. They have advised promising startups in these areas and have experience in developing and managing information management and analytics projects. Their
+
+You: bye
